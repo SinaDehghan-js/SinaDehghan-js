@@ -8,7 +8,7 @@
 
 ---
 
-## 🩸 WHO AM I?
+ 🩸 WHO AM I?
 
 I'm a Frontend Developer passionate about building modern, 
 responsive, and visually engaging web experiences.
@@ -26,7 +26,7 @@ Code with purpose. Design with passion. Build without limits.
 
 
 
-## ⚡ TECH STACK
+⚡ TECH STACK
 
 
 
@@ -40,9 +40,7 @@ Code with purpose. Design with passion. Build without limits.
 <br>
 <br>
 
-
-
-## 🔥 CURRENTLY EXPLORING
+ 🔥 CURRENTLY EXPLORING
 
 <div align="center">
 
@@ -54,7 +52,7 @@ Code with purpose. Design with passion. Build without limits.
 <br>
 
 
-## 📊 GITHUB STATISTICS
+ 📊 GITHUB STATISTICS
 
 <div align="center">
 
